@@ -16,6 +16,6 @@ OC.L10N.register(
     "Use two-factor authentication via Nextcloud notifications" : "Zwei-Faktor-Authentifizierung mittels Nextcloud-Benachrichtigungen benutzen",
     "Please accept the request on one of your logged in devices." : "Bitte akzeptieren Sie die Anfrage auf einem Ihrer eingeloggten Geräte.",
     "You will be redirected automatically once this login has been accepted." : "Nach Bestätigung dieses Anmeldeversuches werden Sie automatisch weitergeleitet.",
-    "Please wait …" : "Bitte warten …"
+    "Please wait …" : "Bitte warten …"
 },
 "nplurals=2; plural=(n != 1);");

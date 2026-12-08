@@ -11,9 +11,9 @@ OC.L10N.register(
     "Two-Factor Authentication via Nextcloud notification" : "Autenticación de dos factores a través de notificaciones NextCloud",
     "Allows using any of your logged in devices as second factor" : "Permite que cualquier dispositivo en el que haya iniciado sesión se use como un segundo factor.",
     "Your login attempt was rejected." : "Se ha rechazado tu intento de inicio de sesión.",
-    "Use two-factor authentication via Nextcloud notifications" : "Usar autenticación de dos factores a través de notificaciones de NextCloud",
     "Please accept the request on one of your logged in devices." : "Por favor, acepta la solicitud de acceso en uno de sus dispositivos donde haya iniciado sesión anteriormente.",
     "You will be redirected automatically once this login has been accepted." : "Serás redirigido automáticamente cuando este inicio de sesión haya sido aceptado",
-    "Please wait …" : "Por favor espera..."
+    "Please wait …" : "Por favor espera...",
+    "Use two-factor authentication via Nextcloud notifications" : "Usar autenticación de dos factores a través de notificaciones de NextCloud"
 },
 "nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;");

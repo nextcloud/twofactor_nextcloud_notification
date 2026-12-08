@@ -13,9 +13,9 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Schváľte toto prihlásenie na jednom zo svojich ďalších zariadení.",
     "Please wait …" : "Počkajte …",
     "Your login attempt was rejected." : "Váš pokus o prihlásenie bol zamietnutý.",
-    "Use two-factor authentication via Nextcloud notifications" : "Použite dvojfázové overenie prostredníctvom oznamov Nextcloud",
     "Please accept the request on one of your logged in devices." : "Prosím akceptujte požadavku na jednom z vašich prihlásených zariadení.",
     "You will be redirected automatically once this login has been accepted." : "Po akceptovaní tohto prihlásenia budete automaticky presmerovaný.",
-    "Please wait …" : "Čakajte prosím..."
+    "Please wait …" : "Čakajte prosím...",
+    "Use two-factor authentication via Nextcloud notifications" : "Použite dvojfázové overenie prostredníctvom oznamov Nextcloud"
 },
 "nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 && n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);");

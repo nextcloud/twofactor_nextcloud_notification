@@ -13,9 +13,9 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Godkänn den här inloggningen på en av dina andra enheter.",
     "Please wait …" : "Vänta …",
     "Your login attempt was rejected." : "Ditt inloggningsförsök avvisades.",
-    "Use two-factor authentication via Nextcloud notifications" : "Använd tvåfaktorsautentisering via Nextcloud-aviseringar",
     "Please accept the request on one of your logged in devices." : "Godkänn begäran på en av dina inloggade enheter.",
     "You will be redirected automatically once this login has been accepted." : "Du omdirigeras automatiskt när denna inloggning har godkänts.",
-    "Please wait …" : "Vänta …"
+    "Please wait …" : "Vänta …",
+    "Use two-factor authentication via Nextcloud notifications" : "Använd tvåfaktorsautentisering via Nextcloud-aviseringar"
 },
 "nplurals=2; plural=(n != 1);");

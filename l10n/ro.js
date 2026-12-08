@@ -13,9 +13,9 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Aprobă această autentificare pe unul dintre celelalte dispozitive ale tale.",
     "Please wait …" : "Așteaptă …",
     "Your login attempt was rejected." : "Încercarea de autentificare a fost respinsă.",
-    "Use two-factor authentication via Nextcloud notifications" : "Folosește autentificarea în doi pași prin notificări Nextcloud",
     "Please accept the request on one of your logged in devices." : "Acceptă solicitarea pe unul dintre dispozitivele tale conectate.",
     "You will be redirected automatically once this login has been accepted." : "Vei fi redirecționat automat după ce această autentificare este acceptată.",
-    "Please wait …" : "Așteaptă…"
+    "Please wait …" : "Așteaptă…",
+    "Use two-factor authentication via Nextcloud notifications" : "Folosește autentificarea în doi pași prin notificări Nextcloud"
 },
 "nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?2:1));");

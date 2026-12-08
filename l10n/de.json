@@ -11,9 +11,9 @@
     "Approve this login on one of your other devices." : "Diese Anmeldung auf einem anderen Gerät bestätigen.",
     "Please wait …" : "Bitte warten …",
     "Your login attempt was rejected." : "Dein Anmeldeversuch wurde zurückgewiesen.",
-    "Use two-factor authentication via Nextcloud notifications" : "Benutze Zwei-Faktor-Authentifizierung über Nextcloud-Benachrichtigungen",
     "Please accept the request on one of your logged in devices." : "Bitte akzeptiere die Anfrage auf einem deiner angemeldeten Geräte.",
     "You will be redirected automatically once this login has been accepted." : "Nach Bestätigung dieses Anmeldeversuches wirst du automatisch weitergeleitet.",
-    "Please wait …" : "Bitte warten …"
+    "Please wait …" : "Bitte warten …",
+    "Use two-factor authentication via Nextcloud notifications" : "Benutze Zwei-Faktor-Authentifizierung über Nextcloud-Benachrichtigungen"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

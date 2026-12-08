@@ -13,9 +13,9 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Bu oturum açma işlemini diğer aygıtlarınızın birinden onaylayın.",
     "Please wait …" : "Lütfen bekleyin…",
     "Your login attempt was rejected." : "Oturum açma girişiminiz reddedildi.",
-    "Use two-factor authentication via Nextcloud notifications" : "Nextcloud bildirimi ile iki adımlı doğrulama kullanılsın",
     "Please accept the request on one of your logged in devices." : "Lütfen oturum açmış aygıtlarınızın birinden isteği kabul edin.",
     "You will be redirected automatically once this login has been accepted." : "Oturum açma isteği kabul edildiğinde otomatik olarak yönlendirileceksiniz.",
-    "Please wait …" : "Lütfen bekleyin …"
+    "Please wait …" : "Lütfen bekleyin …",
+    "Use two-factor authentication via Nextcloud notifications" : "Nextcloud bildirimi ile iki adımlı doğrulama kullanılsın"
 },
 "nplurals=2; plural=(n > 1);");

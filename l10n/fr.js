@@ -13,6 +13,8 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Approuvez cette connexion sur un de vos autres appareils.",
     "Please wait …" : "Patientez ...",
     "Your login attempt was rejected." : "Votre tentative de connexion a été refusée.",
+    "Could not update two-factor authentication setting" : "Impossible de mettre à jour le paramétrage de l'authentification à double facteur",
+    "Nextcloud notifications" : "Notifications Nextcloud",
     "Please accept the request on one of your logged in devices." : "Veuillez accepter la demande sur un de vos appareils identifiés.",
     "You will be redirected automatically once this login has been accepted." : "Vous serez redirigé automatiquement dès que cette connexion sera acceptée.",
     "Please wait …" : "Veuillez patienter…",

@@ -13,6 +13,8 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Keur deze inlogpoging goed op een van je andere apparaten.",
     "Please wait …" : "Even geduld …",
     "Your login attempt was rejected." : "Je inlogpoging is afgewezen.",
+    "Could not update two-factor authentication setting" : "Kan de instelling voor tweestapsverificatie niet bijwerken",
+    "Nextcloud notifications" : "Meldingen van Nextcloud",
     "Please accept the request on one of your logged in devices." : "Accepteer de aanvraag op een van je ingelogde apparaten.",
     "You will be redirected automatically once this login has been accepted." : "Je wordt automatisch doorgestuurd zodra deze inlogpoging is goedgekeurd.",
     "Please wait …" : "Even geduld …",

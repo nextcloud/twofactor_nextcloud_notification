@@ -13,6 +13,8 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Kinnita see sisselogimine mõnes sinu muus seadmes.",
     "Please wait …" : "Palun oota...",
     "Your login attempt was rejected." : "Sinu sisselogimiskatse lükati tagasi",
+    "Could not update two-factor authentication setting" : "Kaheastmelise autentimise seadistuste uuendamine ei õnnestunud",
+    "Nextcloud notifications" : "Nextcloudi teavitused",
     "Please accept the request on one of your logged in devices." : "Palun nõustu selle päringuga mõnes oma seadmes, kus oled sellesse Nextcloudi serverisse sisse loginud.",
     "You will be redirected automatically once this login has been accepted." : "Peale sisselogimisega nõustumist suuname sind automaatselt edasi.",
     "Please wait …" : "Palun oota...",

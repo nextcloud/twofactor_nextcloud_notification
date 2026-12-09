@@ -13,6 +13,8 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "請在您的其他裝置上批准此次登入。",
     "Please wait …" : "請稍候 …",
     "Your login attempt was rejected." : "您的登入操作已被拒絕",
+    "Could not update two-factor authentication setting" : "無法更新雙重認證設定",
+    "Nextcloud notifications" : "Nextcloud 通知",
     "Please accept the request on one of your logged in devices." : "請在您已登入的某個設備上核准登入請求。",
     "You will be redirected automatically once this login has been accepted." : "一旦核准登入帳號後，頁面將自動重新導向。",
     "Please wait …" : "請稍候…",

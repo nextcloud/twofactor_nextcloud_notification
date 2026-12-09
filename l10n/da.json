@@ -11,6 +11,8 @@
     "Approve this login on one of your other devices." : "Godkend dette login på en af dine andre enheder.",
     "Please wait …" : "Vent …",
     "Your login attempt was rejected." : "Dit loginforsøg blev afvist.",
+    "Could not update two-factor authentication setting" : "Indstillingen for to-faktor-godkendelse kunne ikke opdateres",
+    "Nextcloud notifications" : "Nextcloud-notifikationer",
     "Please accept the request on one of your logged in devices." : "Accepter anmodningen på en af dine enheder, der er logget ind.",
     "You will be redirected automatically once this login has been accepted." : "Du vil blive omdirigeret automatisk, når dette login er blevet accepteret.",
     "Please wait …" : "Vent …",

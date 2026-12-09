@@ -11,6 +11,8 @@
     "Approve this login on one of your other devices." : "Подтвердите этот вход на одном из других ваших устройств.",
     "Please wait …" : "Подождите…",
     "Your login attempt was rejected." : "Попытка входа была отклонена.",
+    "Could not update two-factor authentication setting" : "Не удалось обновить параметр двухфакторной аутентификации",
+    "Nextcloud notifications" : "Уведомления Nextcloud",
     "Please accept the request on one of your logged in devices." : "Подтвердите запрос на одном из устройств, где выполнен вход.",
     "You will be redirected automatically once this login has been accepted." : "После подтверждения входа вы будете автоматически перенаправлены.",
     "Please wait …" : "Подождите…",

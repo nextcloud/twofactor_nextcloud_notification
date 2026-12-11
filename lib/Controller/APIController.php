@@ -8,6 +8,7 @@ declare(strict_types=1);
 
 namespace OCA\TwoFactorNextcloudNotification\Controller;
 
+use OCA\TwoFactorNextcloudNotification\AuditLog\Operation;
 use OCA\TwoFactorNextcloudNotification\Db\Token;
 use OCA\TwoFactorNextcloudNotification\Exception\TokenExpireException;
 use OCA\TwoFactorNextcloudNotification\Service\TokenManager;
@@ -19,6 +20,7 @@ use OCP\AppFramework\Http\Attribute\NoTwoFactorRequired;
 use OCP\AppFramework\Http\Attribute\PublicPage;
 use OCP\AppFramework\Http\DataResponse;
 use OCP\AppFramework\OCSController;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IRequest;
 
 class APIController extends OCSController {
@@ -26,6 +28,7 @@ class APIController extends OCSController {
 		string $appName,
 		IRequest $request,
 		private readonly TokenManager $tokenManager,
+		private readonly IEventDispatcher $eventDispatcher,
 		private readonly ?string $userId = null,
 	) {
 		parent::__construct($appName, $request);
@@ -62,6 +65,11 @@ class APIController extends OCSController {
 		$token->setStatus(Token::ACCEPTED);
 		$this->tokenManager->update($token);
 
+		$this->eventDispatcher->dispatchTyped(Operation::AttemptApproved->event('Login attempt %s of user %s was approved by notification', [
+			'attemptId' => $attemptId,
+			'userId' => $token->getUserId(),
+		]));
+
 		return new DataResponse([], Http::STATUS_ACCEPTED);
 	}
 
@@ -95,6 +103,11 @@ class APIController extends OCSController {
 
 		$token->setStatus(Token::REJECTED);
 		$this->tokenManager->update($token);
+
+		$this->eventDispatcher->dispatchTyped(Operation::AttemptRejected->event('Login attempt %s of user %s was rejected by notification', [
+			'attemptId' => $attemptId,
+			'userId' => $token->getUserId(),
+		]));
 
 		return new DataResponse([], Http::STATUS_OK);
 	}

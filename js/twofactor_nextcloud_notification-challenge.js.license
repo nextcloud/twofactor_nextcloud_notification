@@ -36,7 +36,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 0.11.10
 	- license: MIT
 - semver
-	- version: 7.8.5
+	- version: 7.8.6
 	- license: ISC
 - vue
 	- version: 3.5.46

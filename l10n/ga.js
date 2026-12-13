@@ -13,6 +13,8 @@ OC.L10N.register(
     "Approve this login on one of your other devices." : "Ceadaigh an logáil isteach seo ar cheann de do ghléasanna eile.",
     "Please wait …" : "Fan le do thoil …",
     "Your login attempt was rejected." : "Diúltaíodh do d'iarracht logáil isteach.",
+    "Could not update two-factor authentication setting" : "Níorbh fhéidir an socrú fíordheimhnithe dhá fhachtóir a nuashonrú",
+    "Nextcloud notifications" : "Fógraí Nextcloud",
     "Please accept the request on one of your logged in devices." : "Glac leis an iarratas ar cheann de do ghléasanna logáilte isteach.",
     "You will be redirected automatically once this login has been accepted." : "Déanfar tú a atreorú go huathoibríoch nuair a ghlactar leis an logáil isteach seo.",
     "Please wait …" : "Fán le do thoil …",

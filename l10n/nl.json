@@ -9,7 +9,7 @@
     "Two-Factor Authentication via Nextcloud notification" : "Tweestapsverificatie via Nextcloud-melding",
     "Allows using any of your logged in devices as second factor" : "Maakt het mogelijk om apparaten waarop je bent ingelogd als tweede factor te gebruiken",
     "Approve this login on one of your other devices." : "Keur deze inlogpoging goed op een van je andere apparaten.",
-    "Please wait …" : "Even geduld …",
+    "Please wait …" : "Een ogenblik geduld …",
     "Your login attempt was rejected." : "Je inlogpoging is afgewezen.",
     "Could not update two-factor authentication setting" : "Kan de instelling voor tweestapsverificatie niet bijwerken",
     "Nextcloud notifications" : "Meldingen van Nextcloud",

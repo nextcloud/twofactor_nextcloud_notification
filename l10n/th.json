@@ -1,4 +1,6 @@
 { "translations": {
-    "Cancel" : "ยกเลิก"
+    "Approve" : "อนุมัติ",
+    "Cancel" : "ยกเลิก",
+    "Please wait …" : "โปรดรอสักครู่ …"
 },"pluralForm" :"nplurals=1; plural=0;"
 }

@@ -5,7 +5,7 @@ OC.L10N.register(
     "Approve" : "Godkänn",
     "Cancel" : "Avbryt",
     "Login attempt from IP address {ip}" : "Inloggningsförsök från IP-adress {ip}",
-    "If you are currently trying log in from another device or browser please approve the request. If you are not trying to log in at the moment, you should use the cancel option to abort the login attempt." : "Godkänn begäran om du försöker logga in från en annan enhet eller webbläsare. Avbryt inloggningsförsöket om du inte försöker logga in just nu.",
+    "If you are currently trying log in from another device or browser please approve the request. If you are not trying to log in at the moment, you should use the cancel option to abort the login attempt." : "Godkänn begäran om du försöker logga in från en annan enhet eller webbläsare. Avbryt begäran om du inte försöker logga in just nu.",
     "Nextcloud Notification" : "Nextcloud-avisering",
     "Authenticate using a device that is already logged in to your account" : "Autentisera med en enhet som redan är inloggad på ditt konto",
     "Two-Factor Authentication via Nextcloud notification" : "Tvåfaktorsautentisering via Nextcloud-avisering",

@@ -15,7 +15,7 @@ OC.L10N.register(
     "Your login attempt was rejected." : "Je inlogpoging is afgewezen.",
     "Could not update two-factor authentication setting" : "Kan de instelling voor tweestapsverificatie niet bijwerken",
     "Nextcloud notifications" : "Meldingen van Nextcloud",
-    "Please accept the request on one of your logged in devices." : "Accepteer de aanvraag op een van je ingelogde apparaten.",
+    "Please accept the request on one of your logged in devices." : "Accepteer het verzoek op een van je ingelogde apparaten.",
     "You will be redirected automatically once this login has been accepted." : "Je wordt automatisch doorgestuurd zodra deze inlogpoging is goedgekeurd.",
     "Please wait …" : "Even geduld …",
     "Use two-factor authentication via Nextcloud notifications" : "Tweestapsverificatie via Nextcloud-meldingen gebruiken"

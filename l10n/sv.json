@@ -13,7 +13,7 @@
     "Your login attempt was rejected." : "Ditt inloggningsförsök avvisades.",
     "Could not update two-factor authentication setting" : "Det gick inte att uppdatera inställningen för tvåfaktorsautentisering",
     "Nextcloud notifications" : "Nextcloud-aviseringar",
-    "Please accept the request on one of your logged in devices." : "Godkänn begäran på en av dina inloggade enheter.",
+    "Please accept the request on one of your logged in devices." : "Godkänn begäran på en av enheterna där du är inloggad.",
     "You will be redirected automatically once this login has been accepted." : "Du omdirigeras automatiskt när denna inloggning har godkänts.",
     "Please wait …" : "Vänta …",
     "Use two-factor authentication via Nextcloud notifications" : "Använd tvåfaktorsautentisering via Nextcloud-aviseringar"

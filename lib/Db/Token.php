@@ -9,6 +9,7 @@ declare(strict_types=1);
 namespace OCA\TwoFactorNextcloudNotification\Db;
 
 use OCP\AppFramework\Db\Entity;
+use OCP\DB\Schema\ColumnType;
 
 /**
  * @method string getUserId()
@@ -35,9 +36,9 @@ class Token extends Entity {
 	protected $timestamp;
 
 	public function __construct() {
-		$this->addType('userId', \OCP\DB\Schema\ColumnType::String);
-		$this->addType('token', \OCP\DB\Schema\ColumnType::String);
-		$this->addType('status', \OCP\DB\Schema\ColumnType::Integer);
-		$this->addType('timestamp', \OCP\DB\Schema\ColumnType::Integer);
+		$this->addType('userId', ColumnType::String);
+		$this->addType('token', ColumnType::String);
+		$this->addType('status', ColumnType::Integer);
+		$this->addType('timestamp', ColumnType::Integer);
 	}
 }

@@ -11,6 +11,7 @@ namespace OCA\TwoFactorNextcloudNotification\Migration;
 
 use Closure;
 use OCP\DB\ISchemaWrapper;
+use OCP\DB\Schema\ColumnType;
 use OCP\Migration\IOutput;
 use OCP\Migration\SimpleMigrationStep;
 
@@ -29,24 +30,24 @@ class Version4000Date20240802134537 extends SimpleMigrationStep {
 		if (!$schema->hasTable('twofactor_tnn_tokens')) {
 			$table = $schema->createTable('twofactor_tnn_tokens');
 
-			$table->addColumn('id', \OCP\DB\Schema\ColumnType::Integer, [
+			$table->addColumn('id', ColumnType::Integer, [
 				'autoincrement' => true,
 				'notnull' => true,
 				'length' => 20,
 			]);
-			$table->addColumn('user_id', \OCP\DB\Schema\ColumnType::String, [
+			$table->addColumn('user_id', ColumnType::String, [
 				'notnull' => true,
 				'length' => 64,
 			]);
-			$table->addColumn('token', \OCP\DB\Schema\ColumnType::String, [
+			$table->addColumn('token', ColumnType::String, [
 				'notnull' => true,
 				'length' => 40,
 			]);
-			$table->addColumn('timestamp', \OCP\DB\Schema\ColumnType::Integer, [
+			$table->addColumn('timestamp', ColumnType::Integer, [
 				'notnull' => true,
 				'length' => 20,
 			]);
-			$table->addColumn('status', \OCP\DB\Schema\ColumnType::Integer, [
+			$table->addColumn('status', ColumnType::Integer, [
 				'notnull' => true,
 				'length' => 2,
 			]);

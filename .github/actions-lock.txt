@@ -29,3 +29,5 @@ d390d57a1a0b1eb1ad51f90539a96e4c openapi.yml
 7ba4e6b584196dc093441c7a7c86d13c release-relay.yml
 180cf792b17b83632f811be6714d8298 block-stable-migrations.yml
 5b6fe87157dad78ae1787bc11172a512 node-dist-unchanged.yml
+ea52a16c71081514a41df3e15364ef82 ai-policy.yml
+f6872b1c1bc4b11e1c8e3387032e9ea9 block-unconventional-commits.yml
